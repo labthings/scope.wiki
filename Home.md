@@ -2,6 +2,16 @@
 
 ## Terminology
 
+_**Thing**_ - An abstraction of a physical or a virtual entity whose metadata and interfaces are described by a Thing Description, whereas a virtual entity is the composition of one or more Things.
+
+_**Component**_ - An abstraction of a physical or a virtual entity used _by_ a _Thing's_ functionality, but not individually described by a Thing Description. For example, a Python `picamera` object may be a component of a microscope _Thing_, and server-side extensions adding functionality to the microscope _Thing_ can access and use the `picamera` component's Python functionality.
+
+_**Gateway**_ - A physical device connected to a network of _Things_, acting as both a _Thing_ directory, and a user-interface for _Thing_ functionality.
+
+_**Datastore**_ - A physical device connected to a network of _Things_, listening to, and storing, a user-defined subset of available _Thing_ events across a user-defined subset of the network. For example, a _Datastore_ can be set up to permanently log all experimental data events, as well as all error and warning events.
+
+Core Web of Things terminology can be found from the [Web of Things (WoT) Architecture specification](https://www.w3.org/TR/wot-architecture/#terminology)
+
 ## Spec
 
 ### Architecture
