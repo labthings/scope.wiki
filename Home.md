@@ -26,6 +26,10 @@
 
 * Specification will include additional schema `@context` specific to LabThings. This will introduce a vocabulary for common laboratory _Properties_, _Actions_, and _Events_.
 
+### Thing Widgets
+
+* Based on standard HTML Components (Custom Elements), it would allow _Thing_ developers to create sets of graphical "widgets" to control the device, which can then be imported into the _Gateway_ interface, and hopefully Jupyter notebooks.
+
 ## Framework
 
 ### [Python-LabThings](https://github.com/labthings/python-labthings)
