@@ -4,6 +4,12 @@ Lab instruments (or Things) can be **automatically discovered over any standard 
 
 Existing lab instruments can be adapted for Lab Things compatibility by using low cost devices such as Raspberry Pis or Arduino as intermediate "proxy" devices.
 
+Instrumentation control poses a unique set of programming challenges related to resource locking, asynchronous execution, experiment planning, and data management. LabThings aims to provide a framework for solving these problems in an open, interoperable way using existing standards and technologies. Good solutions to many of these problems exist outside of research laboratory development. By utilizing these widely used, open standards, labs can begin to move away from often prohibitively expensive, proprietary solutions, and modernize lab automation in a sustainable and accessible fashion.
+
+**[Project Scope](../Project-Scope)**
+
+**[Underlying Frameworks](../Underlying-frameworks)**
+
 ## For lab developers
 * [x] Built on existing Web of Things standards
 * [x] Easily build a network API out of existing instrument code
