@@ -7,7 +7,7 @@ Existing lab instruments can be adapted for Lab Things compatibility by using lo
 ## For lab developers
 * [x] Built on existing Web of Things standards
 * [x] Easily build a network API out of existing instrument code
-* [x] Bind properties _and actions (not yet implemented)_ to existing code, and automatically generate events for all interactions 
+* [x] Bind properties and actions to existing code, and automatically generate events for all interactions 
 * [x] Built-in support for handling long running background tasks, including component locking for Async-safety
 * [x] Automatically generate full, interactive documentation, including JSON schemas 
 * [x] Automatically generate a standard Thing Description for whole-lab interoperability 
