@@ -10,6 +10,9 @@ Instrumentation control poses a unique set of programming challenges related to 
 
 **[Underlying Frameworks](./Underlying-frameworks)**
 
+## Existing usage
+* LabThings started as the backend for the [OpenFlexure Microscope](https://openflexure.org/projects/microscope/), an open-source 3D printed microscope. A broad overview of the microscopes capabilities can be watched [in this 2019 PyCon UK talk](https://www.youtube.com/watch?v=0F1pBmWuU3M).
+
 ## For lab developers
 * [x] Built on existing Web of Things standards
 * [x] Easily build a network API out of existing instrument code
