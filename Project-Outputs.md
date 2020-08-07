@@ -7,8 +7,13 @@
 ## Server libraries
 
 * [X] Python
-* [X] Arduino
-...
+* [ ] Arduino
+  * [X] ESP32/8266
+  * [X] WiFi100
+  * [X] Arduino + Ethernet
+  * [X] Seeed Wio terminal
+  * [ ] Portenta H7
+
 
 ## Developer utilities
 
